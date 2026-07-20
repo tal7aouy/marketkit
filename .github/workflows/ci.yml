@@ -1,0 +1,62 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  shell:
+    name: Shell scripts
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Syntax check
+        run: |
+          bash -n install.sh
+          bash -n uninstall.sh
+
+      - name: ShellCheck
+        run: |
+          sudo apt-get update && sudo apt-get install -y shellcheck
+          shellcheck install.sh uninstall.sh
+
+  python:
+    name: Python scripts
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.8", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Compile check
+        run: python -m compileall -q scripts/
+
+      - name: Lint
+        run: |
+          pip install ruff
+          ruff check scripts/ --select E9,F63,F7,F82
+
+  structure:
+    name: Skill manifest
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Every skill directory is registered in install.sh and uninstall.sh
+        run: |
+          status=0
+          for dir in skills/*/; do
+            skill="$(basename "$dir")"
+            [ -f "$dir/SKILL.md" ] || { echo "::error::$skill is missing SKILL.md"; status=1; }
+            grep -q "\"$skill\"" install.sh   || { echo "::error::$skill not listed in install.sh"; status=1; }
+            grep -q "\"$skill\"" uninstall.sh || { echo "::error::$skill not listed in uninstall.sh"; status=1; }
+          done
+          exit $status

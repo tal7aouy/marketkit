@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" role="img" aria-labelledby="t d" fill="none">
+  <title id="t">MarketKit</title>
+  <desc id="d">MarketKit — AI marketing skills for Claude Code</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1020"/>
+      <stop offset="55%" stop-color="#111832"/>
+      <stop offset="100%" stop-color="#1A1033"/>
+    </linearGradient>
+
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#EC4899"/>
+    </linearGradient>
+
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#F472B6"/>
+    </linearGradient>
+
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.5" fill="#FFFFFF" fill-opacity="0.045"/>
+    </pattern>
+
+    <clipPath id="round">
+      <rect width="900" height="320" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#round)">
+    <rect width="900" height="320" fill="url(#bg)"/>
+    <rect width="900" height="320" fill="url(#dots)"/>
+    <circle cx="690" cy="70" r="230" fill="url(#glow)"/>
+
+    <!-- ── Left: wordmark ─────────────────────────────── -->
+    <rect x="56" y="58" width="52" height="4" rx="2" fill="url(#accent)"/>
+
+    <text x="56" y="122" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Inter, Helvetica, sans-serif"
+          font-size="54" font-weight="700" letter-spacing="-1.5">
+      <tspan fill="#F8FAFC">Market</tspan><tspan fill="url(#accent)">Kit</tspan>
+    </text>
+
+    <text x="58" y="152" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Inter, Helvetica, sans-serif"
+          font-size="16" fill="#94A3B8">AI marketing skills for Claude Code</text>
+
+    <text x="58" y="180" font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+          font-size="12" fill="#64748B" letter-spacing="0.4">15 skills · 5 parallel agents · 4 scripts · PDF reports</text>
+
+    <!-- command chips -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12"
+       fill="#C4B5FD" text-anchor="middle">
+      <rect x="56"  y="204" width="68"  height="26" rx="13" fill="#8B5CF6" fill-opacity="0.13" stroke="#8B5CF6" stroke-opacity="0.28"/>
+      <text x="90"  y="221">/audit</text>
+      <rect x="132" y="204" width="62"  height="26" rx="13" fill="#8B5CF6" fill-opacity="0.13" stroke="#8B5CF6" stroke-opacity="0.28"/>
+      <text x="163" y="221">/copy</text>
+      <rect x="202" y="204" width="76"  height="26" rx="13" fill="#8B5CF6" fill-opacity="0.13" stroke="#8B5CF6" stroke-opacity="0.28"/>
+      <text x="240" y="221">/emails</text>
+      <rect x="286" y="204" width="72"  height="26" rx="13" fill="#8B5CF6" fill-opacity="0.13" stroke="#8B5CF6" stroke-opacity="0.28"/>
+      <text x="322" y="221">/social</text>
+
+      <rect x="56"  y="240" width="74"  height="26" rx="13" fill="#EC4899" fill-opacity="0.11" stroke="#EC4899" stroke-opacity="0.26"/>
+      <text x="93"  y="257" fill="#F9A8D4">/funnel</text>
+      <rect x="138" y="240" width="52"  height="26" rx="13" fill="#EC4899" fill-opacity="0.11" stroke="#EC4899" stroke-opacity="0.26"/>
+      <text x="164" y="257" fill="#F9A8D4">/seo</text>
+      <rect x="198" y="240" width="68"  height="26" rx="13" fill="#EC4899" fill-opacity="0.11" stroke="#EC4899" stroke-opacity="0.26"/>
+      <text x="232" y="257" fill="#F9A8D4">/brand</text>
+      <rect x="274" y="240" width="104" height="26" rx="13" fill="#EC4899" fill-opacity="0.11" stroke="#EC4899" stroke-opacity="0.26"/>
+      <text x="326" y="257" fill="#F9A8D4">/report-pdf</text>
+    </g>
+
+    <!-- ── Right: terminal preview ────────────────────── -->
+    <rect x="512" y="52" width="344" height="216" rx="11" fill="#080C18" stroke="#FFFFFF" stroke-opacity="0.09"/>
+    <path d="M512 63a11 11 0 0 1 11-11h322a11 11 0 0 1 11 11v19H512z" fill="#FFFFFF" fill-opacity="0.04"/>
+    <circle cx="532" cy="67" r="4" fill="#F87171" fill-opacity="0.75"/>
+    <circle cx="547" cy="67" r="4" fill="#FBBF24" fill-opacity="0.75"/>
+    <circle cx="562" cy="67" r="4" fill="#34D399" fill-opacity="0.75"/>
+    <text x="684" y="71" font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+          font-size="10.5" fill="#475569" text-anchor="middle">claude code</text>
+
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">
+      <text x="532" y="110">
+        <tspan fill="#64748B">&gt; </tspan><tspan fill="#F8FAFC">/market audit </tspan><tspan fill="#818CF8">example.com</tspan>
+      </text>
+
+      <!-- score rows -->
+      <text x="532" y="142" fill="#94A3B8">Content</text>
+      <rect x="628" y="134" width="140" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.08"/>
+      <rect x="628" y="134" width="101" height="6" rx="3" fill="url(#bar)"/>
+      <text x="782" y="142" fill="#CBD5E1">72</text>
+
+      <text x="532" y="168" fill="#94A3B8">Conversion</text>
+      <rect x="628" y="160" width="140" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.08"/>
+      <rect x="628" y="160" width="81" height="6" rx="3" fill="url(#bar)"/>
+      <text x="782" y="168" fill="#CBD5E1">58</text>
+
+      <text x="532" y="194" fill="#94A3B8">SEO</text>
+      <rect x="628" y="186" width="140" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.08"/>
+      <rect x="628" y="186" width="113" height="6" rx="3" fill="url(#bar)"/>
+      <text x="782" y="194" fill="#CBD5E1">81</text>
+
+      <text x="532" y="220" fill="#94A3B8">Brand</text>
+      <rect x="628" y="212" width="140" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.08"/>
+      <rect x="628" y="212" width="106" height="6" rx="3" fill="url(#bar)"/>
+      <text x="782" y="220" fill="#CBD5E1">76</text>
+
+      <line x1="532" y1="236" x2="836" y2="236" stroke="#FFFFFF" stroke-opacity="0.08"/>
+      <text x="532" y="255" fill="#64748B">Marketing Score</text>
+      <text x="836" y="255" font-size="13" font-weight="700" fill="#F472B6" text-anchor="end">69/100</text>
+    </g>
+  </g>
+</svg>
