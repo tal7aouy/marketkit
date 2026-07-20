@@ -33,7 +33,7 @@ echo ""
 SKILLS=("market" "market-audit" "market-copy" "market-emails" "market-social" "market-ads" "market-funnel" "market-competitors" "market-landing" "market-launch" "market-proposal" "market-report" "market-report-pdf" "market-seo" "market-brand")
 for skill in "${SKILLS[@]}"; do
     if [ -d "$SKILLS_DIR/$skill" ]; then
-        rm -rf "$SKILLS_DIR/$skill"
+        rm -rf "${SKILLS_DIR:?}/$skill"
         echo -e "  ${GREEN}✓${NC} Removed skill: $skill"
     fi
 done
