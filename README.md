@@ -237,3 +237,4 @@ If this saves you time, a ⭐ on the [repo](https://github.com/tal7aouy/marketki
 ## License
 
 MIT License — see [LICENSE](LICENSE) for details.
+
